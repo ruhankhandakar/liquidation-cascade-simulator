@@ -6,12 +6,29 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy": "vercel --prod",
+    "spot-check": "node --env-file=.env.local --import tsx scripts/spot-check.ts"
   },
   "dependencies": {
+    "@drift-labs/sdk": "2.156.0",
+    "@kamino-finance/klend-sdk": "8.0.2",
+    "@pythnetwork/hermes-client": "^3.1.0",
+    "@radix-ui/react-slider": "^1.3.6",
+    "@solana/kit": "^2.3.0",
+    "@solana/web3.js": "1.98.0",
+    "bn.js": "^5.2.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "decimal.js": "^10.6.0",
+    "framer-motion": "^12.40.0",
+    "lucide-react": "^1.17.0",
     "next": "16.2.6",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "recharts": "^3.8.1",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -21,6 +38,13 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
     "tailwindcss": "^4",
+    "tsx": "^4.22.3",
     "typescript": "^5"
+  },
+  "pnpm": {
+    "overrides": {
+      "@kamino-finance/farms-sdk": "3.2.24",
+      "@solana/web3.js": "1.98.0"
+    }
   }
 }
